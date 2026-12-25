@@ -12,7 +12,7 @@
     "react-apexcharts": "^1.4.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.8.1",
-    "sass": "^1.58.3"
+    "sass": "^2.0.0"
   },
   "devDependencies": {
     "react-scripts": "5.0.1"
